@@ -1,0 +1,82 @@
+# 📜 DUAL LICENSE & DIGITAL PRODUCT TERMS
+
+Copyright (c) 2026-present Tushar Aggarwal (`tushar2704`)  
+YouTube: [@IamNotIntoTech](https://youtube.com/@IamNotIntoTech) | [@Makerrdesigns](https://youtube.com/@Makerrdesigns)  
+Contact: `tushar.inseec@gmail.com`
+
+This repository and its accompanying Gumroad / digital storefront releases are distributed under a **Dual-License Model**:
+1. **Personal / Non-Commercial License** — **GNU AGPL-3.0** (source code) + **CC BY-NC-ND 4.0** (3D models, STLs, UI assets, graphics & media) + **Single-Purchase Personal EULA** (for paid storefront downloads).
+2. **Commercial License** — A separate paid commercial agreement required for any commercial manufacturing, physical product sales, pre-flashed hardware sales, or proprietary/non-AGPL distribution.
+
+---
+
+## 💻 1. Source Code License — GNU AGPLv3
+
+All original software, firmware source files (`.cpp`, `.c`, `.h`), PlatformIO configurations (`platformio.ini`), partition tables (`.csv`), and build/conversion scripts (`tools/*.py`) — excluding embedded pixel-art asset arrays (`sketch/src/ui/ui_img_*.c`) — are licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** unless governed by a valid Commercial License:
+
+```
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+```
+
+---
+
+## 🎨 2. 3D Models (STL/STEP/3MF), UI Assets & Media — Creative Commons CC BY-NC-ND 4.0
+
+All 3D printable models (`.stl`, `.step`, `.3mf`), enclosure CAD files (`models/`), pixel-art sprite sheets (`assets/`), compiled LVGL image arrays (`sketch/src/ui/ui_img_*.c`), UI layouts, photographs, circuit diagrams, branding, documentation (`BAMBULAB_ESP32_CYD_BLUEPRINT.md`), and video media are licensed strictly under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**:
+
+- 👤 **Attribution**: You must give appropriate credit to Tushar Aggarwal (`tushar2704`) and link to [@IamNotIntoTech](https://youtube.com/@IamNotIntoTech) and [@Makerrdesigns](https://youtube.com/@Makerrdesigns).
+- 🚫 **NonCommercial**: You may **not** use the 3D models, STL files, enclosures, pixel-art assets, or bundled firmware for any commercial purpose, paid service, or physical manufacturing for sale.
+- 🔒 **NoDerivatives**: You may **not** distribute remixes, modifications, or derivative STL/CAD files or asset packs without explicit written permission from the author.
+
+Full license text: <https://creativecommons.org/licenses/by-nc-nd/4.0/>
+
+---
+
+## 🛒 3. One-Time Storefront Purchase Terms (Gumroad & Digital Platforms)
+
+Purchasing this repository, firmware bundle, or `.stl` enclosure pack as a **one-time digital download** on Gumroad or any authorized platform grants you a **Single-User, Personal, Non-Commercial License** only:
+
+1. **Personal Use Only**: You may download, compile, flash onto your own ESP32 CYD board(s), and 3D print the enclosure(s) strictly for your own personal, non-commercial use.
+2. **One-Time Purchase Does NOT Grant Resale Rights**:
+   - You may **NOT** resell, re-list, sublicense, share, leak, mirror, or redistribute the repository, source bundle, compiled `.bin` firmware, pixel-art assets, or `.stl`/`.step`/`.3mf` files on any platform (including Gumroad, Etsy, Cults3D, Printables, MakerWorld, Thingiverse, Patreon, Discord, Telegram, GitHub, eBay, Amazon, or private stores).
+   - You may **NOT** sell physical 3D-printed enclosures, assembled display units, or pre-flashed ESP32 CYD boards using these files under a standard personal purchase.
+   - You may **NOT** include any part of this bundle in paid kits, bundles, courses, or client installations without a Commercial License.
+3. **Non-Transferable**: Your purchase and license key are tied solely to you and may not be transferred, shared across teams/businesses, or resold.
+
+---
+
+## 🔍 4. Digital Tracking, Fingerprinting & Anti-Piracy Notice
+
+To protect creator intellectual property and enforce single-purchase terms across Gumroad and partner platforms:
+- **Digital Tracking & License Binding**: Purchases, license keys, and release downloads are **digitally tracked** and associated with the buyer's order ID, platform account, and license verification record.
+- **File & Mesh Fingerprinting**: Release archives, firmware packages, and `.stl`/CAD deliverables may contain unique **per-purchase digital watermarks / cryptographic fingerprints** that identify the originating transaction if leaked or redistributed.
+- **Enforcement**: Any unauthorized redistribution, public file-sharing, file piracy, or unlicensed commercial resale will result in **immediate revocation of your license**, platform account reporting, DMCA / intellectual property takedowns, and pursuit of applicable legal remedies.
+
+---
+
+## 💼 5. Commercial Licensing & Inquiries
+
+If you or your business wish to:
+1. Sell physical 3D-printed CYD enclosures or assembled smart display units based on these designs,
+2. Pre-flash and sell ESP32 CYD hardware featuring firmware or pixel-art assets from this repository,
+3. Include these designs, firmwares, blueprints, or assets in a commercial product, hardware kit, print-farm deployment, or paid course, or
+4. License the software outside GNU AGPLv3 copyleft and CC BY-NC-ND 4.0 restrictions,
+
+**You MUST hold an active Commercial License Tier** (see [COMMERCIAL_LICENSE.md](./COMMERCIAL_LICENSE.md)):
+- 🛒 **Gumroad Commercial Tier**: Purchase the designated Commercial License edition on Gumroad
+- 💖 **GitHub Sponsors**: [github.com/sponsors/tushar2704](https://github.com/sponsors/tushar2704)
+- 📧 **Direct Commercial Licensing**: `tushar.inseec@gmail.com`

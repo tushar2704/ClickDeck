@@ -1,0 +1,98 @@
+# ==============================================================================
+# Antigravity / AI Agent Customizations & Local Tooling (NEVER expose/commit)
+# ==============================================================================
+.agents/
+.agent/
+_agents/
+_agent/
+.claude/
+.cursor/
+.codex/
+.windsurf/
+.aider*
+
+# ==============================================================================
+# Secrets, Credentials, Keys & Local Provisioning (NEVER commit)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+secrets.h
+**/secrets.h
+secret.h
+**/secret.h
+credentials.h
+**/credentials.h
+wifi_config.h
+**/wifi_config.h
+secrets.json
+**/secrets.json
+credentials.json
+**/credentials.json
+service-account*.json
+*.secret
+*.secrets
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ovpn
+id_rsa*
+id_ed25519*
+*.nvs
+nvs_*.bin
+.nvs/
+
+# ==============================================================================
+# PlatformIO, ESP32-S3 Build Outputs & Release Artifacts
+# ==============================================================================
+.pio/
+.pioenvs/
+.piolibdeps/
+.pio_cache/
+build/
+dist/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.a
+*.hex
+SHA256SUMS
+
+# ==============================================================================
+# IDE / Editor Files
+# ==============================================================================
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ==============================================================================
+# Python / Helper Scripts / Logs / OS Junk
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
