@@ -1,0 +1,9 @@
+{
+  "name": "ClickDeckCore",
+  "version": "1.0.0",
+  "description": "Shared clean-room HAL, SPI mutex, ClickDeck obsidian/amber UI theme, NVS storage, audio/IMU helpers, and screenshot capture for M5Stack Cardputer-Adv (K132-Adv).",
+  "license": "AGPL-3.0-only",
+  "frameworks": ["arduino", "*"],
+  "platforms": ["espressif32", "native"],
+  "headers": ["ClickDeckCore.h"]
+}

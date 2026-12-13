@@ -1,0 +1,10 @@
+# ClickDeck BootHub Protected-Partition Table (8MB Flash)
+# BootHub stays protected in `factory` (0x10000, 1.4 MB).
+# SD/OTA apps are written strictly to `ota_0` (0x170000, 3.2 MB).
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+factory,  app,  factory, 0x10000,  0x160000,
+ota0,     app,  ota_0,   0x170000, 0x320000,
+spiffs,   data, spiffs,  0x490000, 0x360000,
+coredump, data, coredump,0x7F0000, 0x10000,
